@@ -1,4 +1,4 @@
-### Basic Setup Instructions for Contributing to OpenCal
+# Basic Setup Instructions for Contributing to OpenCal
 
 ## Installing Rust and Setting up a Development Environment
 - Install rust using the [rustup](https://rustup.rs) toolchain manager
